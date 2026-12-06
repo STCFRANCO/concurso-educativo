@@ -1,8 +1,8 @@
 # Concurso educativo
 
-Jogo de perguntas para a sala de aula, em progresso. O programa roda na máquina, sem depender de internet depois de instalado. Este repositório explica o que ele faz. O código completo e o instalador não estão aqui.
+Jogo de perguntas para a sala de aula, em progresso. O programa roda na máquina, sem depender de internet depois de instalado. **Este repositório explica o que o programa faz. O código completo e o instalador não estão aqui.**
 
-Para usar, copiar ou instalar o concurso é preciso uma licença de uso da STC FRANCO. O pedido pode ser feito em [stcfranco.com.br](https://stcfranco.com.br) ou pelo [WhatsApp](https://wa.me/5511959282551).
+Para usar, copiar ou instalar o concurso é preciso uma licença de uso da STC FRANCO. O pedido pode ser feito em [stcfranco.com.br](https://stcfranco.com.br) ou pelo [WhatsApp](https://wa.me/5511959282551). Veja também [LICENCA.md](LICENCA.md).
 
 ## O que o programa faz
 
@@ -31,6 +31,11 @@ Criação de uma lista, com quatro opções e a resposta correta.
 
 ![Criar nova lista](imagens/nova-lista.png)
 
+## Tecnologias
+
+- Python e Flet (interface)
+- SQLite (base local, no disco do usuário do Windows)
+
 ## Como está feito
 
 - Python e Flet na interface.
@@ -40,6 +45,15 @@ Criação de uma lista, com quatro opções e a resposta correta.
 - O uso previsto é um computador por vez. Não há sincronização entre máquinas.
 - Para a sala sem internet, a entrega é o programa empacotado, não este repositório.
 
+## Estrutura do repositório
+
+```
+concurso-educativo/
+├── README.md       # Apresentação do projeto (este arquivo)
+├── LICENCA.md      # Licença de uso da STC FRANCO
+└── imagens/        # Capturas de tela (painel, jogo, nova lista)
+```
+
 ## O que ainda falta
 
 1. Modo apresentador e modo participante, com turnos ou equipes.
@@ -47,3 +61,11 @@ Criação de uma lista, com quatro opções e a resposta correta.
 3. Cópia de segurança e restauração pela própria tela.
 
 Enquanto isso não fecha, o código-fonte completo fica fora do GitHub.
+
+## Licença
+
+Copyright © 2026 STC FRANCO. Todos os direitos reservados. Sem uma licença de uso concedida pela STC FRANCO não é permitido instalar, executar, copiar, modificar, revender ou redistribuir o programa. Detalhes em [LICENCA.md](LICENCA.md).
+
+---
+
+*Eliecer Franco — Analista de Infraestrutura | DevOps e Automação com Python | Fundador STC FRANCO — https://github.com/STCFRANCO*
